@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First HTML Website</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My Website</h1>
+
+        <nav>
+            <a href="#home">Home</a> |
+            <a href="#about">About</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <hr>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home">
+
+            <h2>Home</h2>
+
+            <p>
+                Hello, my name is <strong>Mishkat</strong>.<br>
+                I am learning <b>HTML</b>.
+            </p>
+
+            <p>This is an <i>italic</i> word.</p>
+
+            <p>
+                This is an <em>emphasized</em> word because it is important.
+            </p>
+
+            <p>
+                Now have a look at the image below.
+                Can you recognize it?
+            </p>
+
+            <img
+                src="keyboard typing tutorial.png"
+                alt="Keyboard finger placement tutorial"
+                width="300"
+                height="200">
+
+        </section>
+
+        <hr>
+
+        <!-- About Section -->
+        <section id="about">
+
+            <h2>About Me</h2>
+
+            <article>
+
+                <h3>Education</h3>
+
+                <p>
+                    I am currently studying at the
+                    International Islamic University Chittagong.
+                    I love my university very much.
+                </p>
+
+            </article>
+
+            <aside>
+
+                <h3>Quick Fact</h3>
+
+                <p>
+                    I study HTML for 6–8 hours every day.
+                    Sometimes it varies depending on my schedule.
+                </p>
+
+            </aside>
+
+        </section>
+
+        <hr>
+
+        <!-- Skills -->
+        <section>
+
+            <h2>My Skills</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS (Coming Soon)</li>
+                <li>JavaScript (Coming Soon)</li>
+            </ul>
+
+        </section>
+
+        <!-- Daily Routine -->
+        <section>
+
+            <h2>My Daily Routine</h2>
+
+            <ol>
+                <li>Wake up</li>
+                <li>Exercise</li>
+                <li>Read books</li>
+                <li>Practice coding</li>
+                <li>Watch movies</li>
+                <li>Play games</li>
+            </ol>
+
+        </section>
+
+        <hr>
+
+        <!-- Registration Form -->
+        <section>
+
+            <h2>Student Registration Form</h2>
+
+            <form>
+
+                <label for="fullname">Full Name</label><br>
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    placeholder="Enter your full name"
+                    required>
+
+                <br><br>
+
+                <label for="email">Email</label><br>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required>
+
+                <br><br>
+
+                <label for="department">Choose Department</label><br>
+
+                <select
+                    id="department"
+                    name="department"
+                    required>
+
+                    <option value="">--Select Department--</option>
+                    <option value="cse">CSE</option>
+                    <option value="eee">EEE</option>
+                    <option value="ce">CE</option>
+                    <option value="ell">ELL</option>
+                    <option value="all">ALL</option>
+                    <option value="pharmacy">Pharmacy</option>
+                    <option value="law">Law</option>
+
+                </select>
+
+                <br><br>
+
+                <label for="address">Address</label><br>
+
+                <textarea
+                    id="address"
+                    name="address"
+                    rows="5"
+                    cols="30"
+                    placeholder="Enter your address"></textarea>
+
+                <br><br>
+
+                <button type="submit">
+                    Submit
+                </button>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <!-- Audio -->
+        <section>
+
+            <h2>Some Sounds or Audio Clips</h2>
+
+            <audio controls src="N3X - Anything (freetouse.com).mp3">
+                Your browser does not support the audio element.
+            </audio>
+
+            <br><br>
+
+            <audio controls src="N3X - Tell Me (freetouse.com).mp3">
+                Your browser does not support the audio element.
+            </audio>
+
+        </section>
+
+        <hr>
+
+        <!-- Videos -->
+        <section>
+
+            <h2>Videos</h2>
+
+            <video
+                controls
+                width="300"
+                height="200"
+                src="345137_medium.mp4">
+                Your browser does not support the video element.
+            </video>
+
+            <br><br>
+
+            <video
+                controls
+                width="300"
+                height="200"
+                src="359535_medium.mp4">
+                Your browser does not support the video element.
+            </video>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer id="contact">
+
+        <p>&copy; 2026 My First Website</p>
+
+        <a href="https://www.google.com/" target="_blank">
+            Visit Google
+        </a>
+
+    </footer>
+
+</body>
+
+</html>
